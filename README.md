@@ -6,7 +6,7 @@
 
 ## Features
 
-- Calculate the number of classes you need to reach **75% or 60% attendance**.  
+- Calculate the number of classes you need to reach **60% or 75% attendance**.  
 - Determine how many classes you can **safely skip** if you already meet the threshold.  
 - Simple input: total classes conducted and classes attended.  
 - Easy-to-read output for quick planning.  
