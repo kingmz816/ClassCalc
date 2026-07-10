@@ -13,7 +13,7 @@
 
 ---
 
-## Motivation
+## Intent behind creation
 
 Keeping track of attendance manually can be stressful and confusing. **ClassCalc** was built to remove that stress and give students a clear picture of their attendance — **one less thing to worry about, one more thing in control.**  
 
