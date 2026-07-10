@@ -431,7 +431,7 @@
             
             if(validateInputs()) {
                 resultBox.style.display = 'block';
-                const current_percentage = ((x*100)/y).toFixed(1);
+                const current_percentage = ((x*100)/y).toFixed(2);
 
                 const p = Math.floor((x/0.75)-y);
                 const q = Math.ceil((0.75*y-x)/0.25);
